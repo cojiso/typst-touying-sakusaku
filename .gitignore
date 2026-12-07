@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+._*
+
+# Generator dependencies (bun install)
+node_modules/
+
+# tinymist writes PDFs next to the templates. The sample PDFs live in assets/
+template/*.pdf

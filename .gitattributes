@@ -1,0 +1,2 @@
+# Typst PDFs are mostly text, so mark them binary to keep diffs out of the history
+*.pdf binary

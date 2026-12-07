@@ -1,0 +1,11 @@
+{
+  "name": "touying-sakusaku-scripts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gen:radix": "bun scripts/gen-radix.mjs"
+  },
+  "devDependencies": {
+    "@radix-ui/colors": "3.0.0"
+  }
+}
