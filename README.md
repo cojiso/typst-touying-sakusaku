@@ -35,7 +35,6 @@ typst init @preview/touying-sakusaku:0.2.0
 ```typst
 #import "@preview/touying-sakusaku:0.2.0": *
 
-// Uncomment for Japanese
 // #set text(lang: "ja", region: "JP")
 #show: sakusaku-theme.with(
   config-info(
