@@ -2,7 +2,7 @@
 
 English | [日本語](README.ja.md)
 
-A crisp, modern slide theme for [Touying](https://github.com/touying-typ/touying). See [showcase.pdf](assets/showcase.pdf) for slide examples.
+A crisp, modern slide theme for [Touying](https://github.com/touying-typ/touying) ([Typst](https://typst.app)). See [showcase.pdf](assets/showcase.pdf) for slide examples.
 
 - One message per slide
 - Harmonious type and spacing scale

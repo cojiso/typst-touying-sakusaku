@@ -2,7 +2,7 @@
 
 [English](README.md) | 日本語
 
-すっきりとしてモダンな [Touying](https://github.com/touying-typ/touying) のスライドテーマです。スライドのサンプルは [showcase.pdf](assets/showcase.pdf) から確認できます。
+すっきりとしてモダンな [Touying](https://github.com/touying-typ/touying)（[Typst](https://typst.app)）のスライドテーマです。スライドのサンプルは [showcase.pdf](assets/showcase.pdf) から確認できます。
 
 - 1枚に1つのメッセージ
 - 調和のとれた文字サイズと余白のスケール
