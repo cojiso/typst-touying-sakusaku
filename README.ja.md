@@ -12,7 +12,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/logo/sakusaku-logo-color-dark.svg">
-  <img src="assets/logo/sakusaku-logo-color.svg" alt="Sakusaku" height="40">
+  <img src="assets/logo/sakusaku-logo-color.svg" alt="Sakusaku のロゴ" height="40">
 </picture>
 
 [![タイトルスライド、通常のスライド、コードのスライド、写真を並べたスライドの見本](assets/preview.webp)](assets/showcase.pdf)

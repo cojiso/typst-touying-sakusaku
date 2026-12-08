@@ -12,7 +12,7 @@ A crisp, modern slide theme for [Touying](https://github.com/touying-typ/touying
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/logo/sakusaku-logo-color-dark.svg">
-  <img src="assets/logo/sakusaku-logo-color.svg" alt="Sakusaku" height="40">
+  <img src="assets/logo/sakusaku-logo-color.svg" alt="Sakusaku logo" height="40">
 </picture>
 
 [![Preview of title, content, code, and photo grid slides](assets/preview.webp)](assets/showcase.pdf)
