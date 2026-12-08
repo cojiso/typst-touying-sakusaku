@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Regenerate the sample PDFs, the README preview, and the template thumbnail (from scripts/thumbnail.typ).
+# Regenerate the sample PDFs, the README preview, and the template thumbnail.
+# Typst Universe requires the thumbnail to show a page of the template as initialized, so it is the first page of main.typ.
 # Requires typst and ImageMagick (magick).
 set -euo pipefail
 
@@ -20,7 +21,7 @@ compile() { typst compile --package-path "$work/packages" "$@"; }
 compile template/main.typ assets/main.pdf
 compile template/showcase.typ assets/showcase.pdf
 
-compile scripts/thumbnail.typ "$work/thumb.png" --root . --ppi 250
+compile template/main.typ "$work/thumb.png" --pages 1 --ppi 250
 magick "$work/thumb.png" -define webp:lossless=true thumbnail.webp
 
 compile template/showcase.typ "$work/s{p}.png" --ppi 87
