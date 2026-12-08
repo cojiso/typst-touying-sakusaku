@@ -1,6 +1,6 @@
 # touying-sakusaku
 
-English | [日本語](https://github.com/cojiso/typst-touying-sakusaku/blob/main/README.ja.md)
+English | [日本語](https://github.com/cojiso/typst-touying-sakusaku/blob/v0.2.0/README.ja.md)
 
 A crisp, modern slide theme for [Touying](https://touying-typ.github.io/) ([Typst](https://typst.app)). See [showcase.pdf](assets/showcase.pdf) for slide examples.
 
