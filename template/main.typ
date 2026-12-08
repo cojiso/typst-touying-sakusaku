@@ -11,6 +11,7 @@
   ),
   config-info(
     title: [
+      Crisp, modern slides.\
       A descriptive title that previews\
       what the talk covers, and how.
     ],
