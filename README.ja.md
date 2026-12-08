@@ -2,13 +2,13 @@
 
 [English](README.md) | 日本語
 
-すっきりとしてモダンな [Touying](https://github.com/touying-typ/touying)（[Typst](https://typst.app)）のスライドテーマです。スライドのサンプルは [showcase.pdf](assets/showcase.pdf) から確認できます。
+すっきりとしてモダンな [Touying](https://touying-typ.github.io/)（[Typst](https://typst.app)）のスライドテーマです。スライドのサンプルは [showcase.pdf](assets/showcase.pdf) から確認できます。
 
 - 1枚に1つのメッセージ
 - 調和のとれた文字サイズと余白のスケール
 - 和文がきれいに組める
-- Radix の色名で選べる配色
-- Quarto `.qmd` からの書き出しに対応（[quarto-touying-typst](https://github.com/kazuyanagimoto/quarto-touying-typst)）
+- [Radix](https://www.radix-ui.com/colors) の色名で選べる配色
+- [Quarto](https://quarto.org) `.qmd` からの書き出しに対応（[quarto-touying-typst](https://github.com/kazuyanagimoto/quarto-touying-typst)）
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/logo/sakusaku-logo-color-dark.svg">
@@ -21,14 +21,14 @@
 
 ### テンプレートを複製して始める
 
-次のコマンドで、テンプレートから新しいプロジェクトを作成できます。Typst の Web アプリでは、テンプレート一覧からも作成できます。
+次のコマンドで、テンプレートから新しいプロジェクトを作成できます。[Typst の Web アプリ](https://typst.app)では、テンプレート一覧からも作成できます。
 
 ```sh
 typst init @preview/touying-sakusaku:0.2.0
 ```
 
-- `main.typ`（[PDF](assets/main.pdf)）：書き換えて使うスライドのひな形
-- `showcase.typ`（[PDF](assets/showcase.pdf)）：部品や図形の見本（使いたいものを `main.typ` にコピーして使います）
+- [`main.typ`](template/main.typ)（[PDF](assets/main.pdf)）：書き換えて使うスライドのひな形
+- [`showcase.typ`](template/showcase.typ)（[PDF](assets/showcase.pdf)）：部品や図形の見本（使いたいものを `main.typ` にコピーして使います）
 
 ### 手元のドキュメントに組み込んで始める
 
@@ -71,7 +71,7 @@ typst init @preview/touying-sakusaku:0.2.0
 
 ### タイトルスライドの設定
 
-`config-info(..)` に渡します。Touying 標準の `title`、`subtitle`、`author`、`institution`、`logo` に加えて、次の項目を指定できます。
+`config-info(..)` に渡します。[Touying 標準](https://touying-typ.github.io/docs/reference/configs/config-info)の `title`、`subtitle`、`author`、`institution`、`logo` に加えて、次の項目を指定できます。
 
 | 項目 | 説明 |
 | --- | --- |
@@ -131,11 +131,11 @@ typst init @preview/touying-sakusaku:0.2.0
 
 ## ライセンス
 
-パッケージ本体は MIT License（`LICENSE`）です。
+パッケージ本体は MIT License（[`LICENSE`](LICENSE)）です。
 
-`template/` 内のテンプレートファイルは MIT No Attribution（MIT-0、`LICENSE-MIT-0`）です。
+`template/` 内のテンプレートファイルは MIT No Attribution（MIT-0、[`LICENSE-MIT-0`](LICENSE-MIT-0)）です。
 
-- 配色パレットのデータ（`src/radix.typ`）は、[Radix Colors](https://github.com/radix-ui/colors)（MIT License, Copyright (c) 2021 Radix）をもとに作成しています。許諾文は `src/LICENSE-radix.md` にあります。
-- コードの配色テーマ（`src/code-theme/`）は、[Quarto](https://github.com/quarto-dev/quarto-cli) の `arrow-light`・`arrow-dark`（MIT License, Copyright (c) 2020-2024 Posit Software, PBC）を TextMate 形式に変換したものです。許諾文は `src/code-theme/LICENSE-quarto.md` にあります。
+- 配色パレットのデータ（`src/radix.typ`）は、[Radix Colors](https://github.com/radix-ui/colors)（MIT License, Copyright (c) 2021 Radix）をもとに作成しています。許諾文は [`src/LICENSE-radix.md`](src/LICENSE-radix.md) にあります。
+- コードの配色テーマ（`src/code-theme/`）は、[Quarto](https://github.com/quarto-dev/quarto-cli) の `arrow-light`・`arrow-dark`（MIT License, Copyright (c) 2020-2024 Posit Software, PBC）を TextMate 形式に変換したものです。許諾文は [`src/code-theme/LICENSE-quarto.md`](src/code-theme/LICENSE-quarto.md) にあります。
 - 利用しているパッケージ：[touying](https://typst.app/universe/package/touying)、[datify](https://typst.app/universe/package/datify)、[tiptoe](https://typst.app/universe/package/tiptoe)
 - 既定フォントの [Noto Sans JP](https://fonts.google.com/noto/specimen/Noto+Sans+JP)（SIL Open Font License 1.1）は同梱していません。Google Fonts から導入できます。

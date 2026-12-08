@@ -1,14 +1,14 @@
 # touying-sakusaku
 
-English | [日本語](README.ja.md)
+English | [日本語](https://github.com/cojiso/typst-touying-sakusaku/blob/main/README.ja.md)
 
-A crisp, modern slide theme for [Touying](https://github.com/touying-typ/touying) ([Typst](https://typst.app)). See [showcase.pdf](assets/showcase.pdf) for slide examples.
+A crisp, modern slide theme for [Touying](https://touying-typ.github.io/) ([Typst](https://typst.app)). See [showcase.pdf](assets/showcase.pdf) for slide examples.
 
 - One message per slide
 - Harmonious type and spacing scale
 - Clean Japanese typesetting
-- Color palettes selectable by Radix color names
-- Works with Quarto `.qmd` export ([quarto-touying-typst](https://github.com/kazuyanagimoto/quarto-touying-typst))
+- Color palettes selectable by [Radix](https://www.radix-ui.com/colors) color names
+- Works with [Quarto](https://quarto.org) `.qmd` export ([quarto-touying-typst](https://github.com/kazuyanagimoto/quarto-touying-typst))
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/logo/sakusaku-logo-color-dark.svg">
@@ -21,14 +21,14 @@ A crisp, modern slide theme for [Touying](https://github.com/touying-typ/touying
 
 ### Start from the template
 
-Run the following command to create a new project from the template (including two slide files and assets). You can also create a project from the template gallery in the Typst web app.
+Run the following command to create a new project from the template (including two slide files and assets). You can also create a project from the template gallery in the [Typst web app](https://typst.app).
 
 ```sh
 typst init @preview/touying-sakusaku:0.2.0
 ```
 
-- `main.typ` ([PDF](assets/main.pdf)): Starter slides ready to edit.
-- `showcase.typ` ([PDF](assets/showcase.pdf)): Examples of components and diagrams to copy into `main.typ`.
+- [`main.typ`](template/main.typ) ([PDF](assets/main.pdf)): Starter slides ready to edit.
+- [`showcase.typ`](template/showcase.typ) ([PDF](assets/showcase.pdf)): Examples of components and diagrams to copy into `main.typ`.
 
 ### Add to an existing document
 
@@ -72,7 +72,7 @@ Pass these options to `#show: sakusaku-theme.with(..)`.
 
 ### Title slide options
 
-Pass these fields to `config-info(..)`. In addition to Touying's standard `title`, `subtitle`, `author`, `institution`, and `logo`, the following fields are supported:
+Pass these fields to `config-info(..)`. In addition to [Touying's standard](https://touying-typ.github.io/docs/reference/configs/config-info) `title`, `subtitle`, `author`, `institution`, and `logo`, the following fields are supported:
 
 | Field | Description |
 | --- | --- |
@@ -132,11 +132,11 @@ Code syntax highlighting uses Quarto's `arrow-light` theme (`arrow-dark` in dark
 
 ## License
 
-This package is licensed under the MIT License (`LICENSE`).
+This package is licensed under the MIT License ([`LICENSE`](LICENSE)).
 
-The template files in `template/` are licensed under MIT No Attribution (MIT-0, `LICENSE-MIT-0`).
+The template files in `template/` are licensed under MIT No Attribution (MIT-0, [`LICENSE-MIT-0`](LICENSE-MIT-0)).
 
-- Color palette data (`src/radix.typ`) is derived from [Radix Colors](https://github.com/radix-ui/colors) (MIT License, Copyright (c) 2021 Radix). See `src/LICENSE-radix.md` for the license text.
-- Code highlighting themes (`src/code-theme/`) are TextMate conversions of `arrow-light` and `arrow-dark` from [Quarto](https://github.com/quarto-dev/quarto-cli) (MIT License, Copyright (c) 2020-2024 Posit Software, PBC). See `src/code-theme/LICENSE-quarto.md` for the license text.
+- Color palette data (`src/radix.typ`) is derived from [Radix Colors](https://github.com/radix-ui/colors) (MIT License, Copyright (c) 2021 Radix). See [`src/LICENSE-radix.md`](src/LICENSE-radix.md) for the license text.
+- Code highlighting themes (`src/code-theme/`) are TextMate conversions of `arrow-light` and `arrow-dark` from [Quarto](https://github.com/quarto-dev/quarto-cli) (MIT License, Copyright (c) 2020-2024 Posit Software, PBC). See [`src/code-theme/LICENSE-quarto.md`](src/code-theme/LICENSE-quarto.md) for the license text.
 - Dependencies: [touying](https://typst.app/universe/package/touying), [datify](https://typst.app/universe/package/datify), [tiptoe](https://typst.app/universe/package/tiptoe)
 - [Noto Sans JP](https://fonts.google.com/noto/specimen/Noto+Sans+JP) (SIL Open Font License 1.1) is the default font. It is not bundled and can be installed from Google Fonts.
