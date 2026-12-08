@@ -15,7 +15,7 @@
   <img src="assets/logo/sakusaku-logo-color.svg" alt="Sakusaku のロゴ" height="40">
 </picture>
 
-[![タイトルスライド、通常のスライド、コードのスライド、写真を並べたスライドの見本](assets/preview.webp)](assets/showcase.pdf)
+[![タイトルスライド、通常のスライド、コードのスライド、画像を並べたスライドの見本](assets/preview.webp)](assets/showcase.pdf)
 
 ## 始め方
 

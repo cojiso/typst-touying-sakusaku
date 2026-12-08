@@ -332,7 +332,7 @@ Knuth が TeX を作りました @knuth1984。Lamport は、その上に LaTeX �
 })
 
 == レイアウト例
-#message[3つ組写真と説明文のセット]
+#message[画像3枚と説明文のセット]
 #grid(columns: 3, gutter: 4pt)[
   #figure(framed(image("images/sample-gradient.webp", width: 100%, height: 53%, fit: "cover")), caption: [グラデーション])
 ][
@@ -340,7 +340,7 @@ Knuth が TeX を作りました @knuth1984。Lamport は、その上に LaTeX �
 ][
   #figure(framed(image("images/sample-pine-flow.svg", width: 100%, height: 53%, fit: "cover")), caption: [松葉散らし文様風])
 ]
-3枚に共通することや、見比べてほしい点をここに書きます。キャプションは写真ごとに短く付けます。
+3枚に共通することや、見比べてほしい点をここに書きます。キャプションは画像ごとに短く付けます。
 
 == 参考文献
 #bibliography("references.bib")
