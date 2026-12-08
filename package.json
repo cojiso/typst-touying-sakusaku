@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "gen:radix": "bun scripts/gen-radix.mjs"
+    "gen:radix": "bun scripts/gen-radix.mjs",
+    "gen:assets": "scripts/gen-assets.sh"
   },
   "devDependencies": {
     "@radix-ui/colors": "3.0.0"
