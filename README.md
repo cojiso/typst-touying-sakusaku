@@ -132,11 +132,11 @@ Code syntax highlighting uses Quarto's `arrow-light` theme (`arrow-dark` in dark
 
 ## License
 
-This package is licensed under the MIT License.
+This package is licensed under the MIT License (`LICENSE`).
 
-The template files in `template/` are licensed under MIT No Attribution (MIT-0).
+The template files in `template/` are licensed under MIT No Attribution (MIT-0, `LICENSE-MIT-0`).
 
-- Color palette data (`src/radix.typ`) is derived from [Radix Colors](https://github.com/radix-ui/colors) (MIT License, Copyright (c) 2021 Radix).
-- Code highlighting themes (`src/code-theme/`) are TextMate conversions of `arrow-light` and `arrow-dark` from [Quarto](https://quarto.org) (MIT License, Copyright (c) 2020-2024 Posit Software, PBC).
+- Color palette data (`src/radix.typ`) is derived from [Radix Colors](https://github.com/radix-ui/colors) (MIT License, Copyright (c) 2021 Radix). See `src/LICENSE-radix.md` for the license text.
+- Code highlighting themes (`src/code-theme/`) are TextMate conversions of `arrow-light` and `arrow-dark` from [Quarto](https://github.com/quarto-dev/quarto-cli) (MIT License, Copyright (c) 2020-2024 Posit Software, PBC). See `src/code-theme/LICENSE-quarto.md` for the license text.
 - Dependencies: [touying](https://typst.app/universe/package/touying), [datify](https://typst.app/universe/package/datify), [tiptoe](https://typst.app/universe/package/tiptoe)
-- [Noto Sans JP](https://fonts.google.com/noto/specimen/Noto+Sans+JP) (SIL Open Font License) is the default font. It is not bundled and can be installed from Google Fonts.
+- [Noto Sans JP](https://fonts.google.com/noto/specimen/Noto+Sans+JP) (SIL Open Font License 1.1) is the default font. It is not bundled and can be installed from Google Fonts.

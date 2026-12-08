@@ -131,11 +131,11 @@ typst init @preview/touying-sakusaku:0.2.0
 
 ## ライセンス
 
-パッケージ本体は MIT License です。
+パッケージ本体は MIT License（`LICENSE`）です。
 
-`template/` 内のテンプレートファイルは MIT No Attribution（MIT-0）です。
+`template/` 内のテンプレートファイルは MIT No Attribution（MIT-0、`LICENSE-MIT-0`）です。
 
-- 配色パレットのデータ（`src/radix.typ`）は、[Radix Colors](https://github.com/radix-ui/colors)（MIT License, Copyright (c) 2021 Radix）をもとに作成しています。
-- コードの配色テーマ（`src/code-theme/`）は、[Quarto](https://quarto.org) の `arrow-light`・`arrow-dark`（MIT License, Copyright (c) 2020-2024 Posit Software, PBC）を TextMate 形式に変換したものです。
+- 配色パレットのデータ（`src/radix.typ`）は、[Radix Colors](https://github.com/radix-ui/colors)（MIT License, Copyright (c) 2021 Radix）をもとに作成しています。許諾文は `src/LICENSE-radix.md` にあります。
+- コードの配色テーマ（`src/code-theme/`）は、[Quarto](https://github.com/quarto-dev/quarto-cli) の `arrow-light`・`arrow-dark`（MIT License, Copyright (c) 2020-2024 Posit Software, PBC）を TextMate 形式に変換したものです。許諾文は `src/code-theme/LICENSE-quarto.md` にあります。
 - 利用しているパッケージ：[touying](https://typst.app/universe/package/touying)、[datify](https://typst.app/universe/package/datify)、[tiptoe](https://typst.app/universe/package/tiptoe)
-- 既定フォントの [Noto Sans JP](https://fonts.google.com/noto/specimen/Noto+Sans+JP)（SIL Open Font License）は同梱していません。Google Fonts から導入できます。
+- 既定フォントの [Noto Sans JP](https://fonts.google.com/noto/specimen/Noto+Sans+JP)（SIL Open Font License 1.1）は同梱していません。Google Fonts から導入できます。
